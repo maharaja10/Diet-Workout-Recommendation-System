@@ -1,0 +1,7 @@
+streamlit>=1.32.0
+pandas>=2.0.0
+numpy>=1.26.0
+scikit-learn>=1.4.0
+plotly>=5.20.0
+spacy>=3.7.0
+# After installing, run: python -m spacy download en_core_web_sm
