@@ -18,3 +18,5 @@ Thumbs.db
 
 # Environment variables
 .env
+
+data/Fitness Exercise/programs_detailed_boostcamp_kaggle.csv
